@@ -3,7 +3,10 @@ FROM alpine:3.25
 RUN apk add -q --no-cache \
         bash \
         make \
-        texlive-full
+        texlive \
+        texmf-dist-fontsrecommended \
+        texmf-dist-latexextra \
+        texmf-dist-plaingeneric
 
 COPY [".", "/usr/src/"]
 
